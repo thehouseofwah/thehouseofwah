@@ -1,16 +1,17 @@
-## Hi there 👋
+<img src="https://github.com/thehouseofwah.png" alt="The House of Wah logo: two dots over a w on a yellow square" width="88">
 
-<!--
-**thehouseofwah/thehouseofwah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# House of Wah
 
-Here are some ideas to get you started:
+Everyday things worth a wah.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+House of Wah is a lifestyle label from India. We make everyday things for the Indian home, one corner of the house at a time. First out of the house: six scented candles from the Power Cut Drawer, numbered 01 to 06.
+
+## Find us
+
+| | |
+|---|---|
+| Shop | [houseofwah.com](https://houseofwah.com) |
+| Instagram | [@houseofwah](https://www.instagram.com/houseofwah/) |
+| Say hello | [hello@houseofwah.com](mailto:hello@houseofwah.com) |
+
+The code behind our shop and how our team works stay private in the houseofwah organisation. This page is the front door.
